@@ -1,134 +1,21 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Gym</title><meta name="theme-color" content="#0a0a0a">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Gym">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="data:image/png;base64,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">
-<style>
-:root{--bg:#0a0a0a;--card:#171717;--card2:#1f1f1f;--ink:#fafafa;--muted:#a3a3a3;--line:#2a2a2a;--accent:#f97316;--accent2:#facc15}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:radial-gradient(600px 300px at 50% -80px,rgba(249,115,22,.35),transparent),var(--bg);color:var(--ink);padding:24px 16px 60px}
-main{max-width:640px;margin:0 auto}h1{margin:0;font-size:32px;font-weight:900;letter-spacing:-.03em;text-transform:uppercase}
-h1 span{color:var(--accent)}.sub{color:var(--muted);margin:5px 0 18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:17px;margin-bottom:13px}
-h2{font-size:16px;margin:0 0 12px;text-transform:uppercase;letter-spacing:.05em}
-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:block;margin:10px 0 6px}
-input,select{width:100%;min-height:51px;border-radius:13px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);padding:0 14px;font-size:16px}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-button{font:inherit;cursor:pointer}.primary{width:100%;min-height:54px;border:0;border-radius:15px;background:linear-gradient(90deg,#ea580c,var(--accent));color:#fff;font-weight:900;font-size:16px;margin-top:14px;text-transform:uppercase;letter-spacing:.03em}
-.small{min-height:38px;padding:0 12px;border-radius:99px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);font-weight:700}
-.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:13px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 12px;text-align:center}
-.stat .k{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0}
-.stat .v{font-size:25px;font-weight:900;margin:5px 0 0;color:var(--accent)}
-.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.row:last-child{border-bottom:0}
-.grow{flex:1;min-width:0}.meta{color:var(--muted);font-size:13px;margin-top:2px}.amt{font-weight:900;white-space:nowrap;color:var(--accent2)}
-.empty{text-align:center;color:var(--muted);padding:20px 8px;line-height:1.55}
-.pr{background:linear-gradient(90deg,rgba(249,115,22,.18),rgba(250,204,21,.12));border:1px solid rgba(249,115,22,.45);border-radius:14px;padding:13px 15px;margin-top:12px;font-weight:800}
-</style></head><body><main>
-<h1>Registro <span>gym</span> 🏋️</h1><p class="sub">Cada kilo cuenta. Apunta, progresa, repite.</p>
-<div class="stat-row">
-<div class="stat"><p class="k">Ejercicios</p><p class="v" id="st-ex">0</p></div>
-<div class="stat"><p class="k">Sesiones</p><p class="v" id="st-sessions">0</p></div>
-<div class="stat"><p class="k">Esta semana</p><p class="v" id="st-week">0</p></div></div>
-<div class="card"><h2>🔥 Registrar serie</h2>
-<label>Ejercicio</label><input id="ex" placeholder="Press banca, sentadilla, peso muerto…" autocomplete="off" list="ex-list"><datalist id="ex-list"></datalist>
-<label>Grupo muscular</label><select id="muscle"><option>Pecho</option><option>Espalda</option><option>Pierna</option><option>Hombro</option><option>Bíceps</option><option>Tríceps</option><option>Abdomen</option><option>Otro</option></select>
-<div class="grid"><div><label>Peso (kg)</label><input id="weight" inputmode="decimal" placeholder="0"></div>
-<div><label>Reps</label><input id="reps" inputmode="numeric" placeholder="0"></div>
-<div><label>Fecha</label><input id="date" type="date"></div></div>
-<button class="primary" id="add">Guardar registro</button></div>
-<div class="card"><h2>📈 Evolución</h2>
-<label>Ejercicio</label><select id="chart-ex"></select><div id="chart"></div><div id="records"></div></div>
-<div class="card"><h2>⚖️ Tu peso corporal</h2>
-<div class="grid" style="grid-template-columns:1fr 1fr"><div><label>Peso (kg)</label><input id="bw" inputmode="decimal" placeholder="0"></div>
-<div><label>Fecha</label><input id="bw-date" type="date"></div></div>
-<button class="primary" id="add-bw">Guardar peso</button><div id="bw-area"></div></div>
-<div class="card"><h2>🗂️ Historial</h2><div id="history"></div></div>
-</main><script>
-var KEY="registro-gym-v1",state={entries:[],bodyweight:[]};
-try{var d=JSON.parse(localStorage.getItem(KEY));if(d){state.entries=d.entries||[];state.bodyweight=d.bodyweight||[];}}catch(e){}
-function save(){localStorage.setItem(KEY,JSON.stringify(state));}
-function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function today(){return new Date().toISOString().slice(0,10);}
-function fmtDate(s){return new Date(s+"T12:00").toLocaleDateString("es-ES",{day:"numeric",month:"short",year:"numeric"});}
-function exercises(){var m={};state.entries.forEach(function(e){m[e.exercise]=1;});return Object.keys(m).sort();}
-function lineChart(dates,vals,color){
- var W=320,H=135,P=12,min=Math.min.apply(null,vals),max=Math.max.apply(null,vals);
- if(max-min<1){max+=0.5;min-=0.5;}
- function X(i){return vals.length===1?W/2:P+i*(W-2*P)/(vals.length-1);}
- function Y(v){return H-P-(v-min)/(max-min)*(H-2*P);}
- var pts=vals.map(function(v,i){return X(i).toFixed(1)+","+Y(v).toFixed(1);}).join(" ");
- var dots=vals.map(function(v,i){return '<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4.5" fill="'+color+'"/>';}).join("");
- return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto"><polyline points="'+pts+'" fill="none" stroke="'+color+'" stroke-width="3" stroke-linejoin="round"/>'+dots+'</svg>'
- +'<p class="meta">De '+fmtDate(dates[0])+' a '+fmtDate(dates[dates.length-1])+'</p>';
-}
-function render(){
- var exs=exercises();
- document.getElementById("st-ex").textContent=exs.length;
- var days={};state.entries.forEach(function(e){days[e.date]=1;});
- document.getElementById("st-sessions").textContent=Object.keys(days).length;
- var ago=new Date();ago.setDate(ago.getDate()-6);var wk={};
- state.entries.forEach(function(e){if(new Date(e.date)>=ago)wk[e.date]=1;});
- document.getElementById("st-week").textContent=Object.keys(wk).length;
- document.getElementById("ex-list").innerHTML=exs.map(function(e){return '<option value="'+esc(e)+'">';}).join("");
- var sel=document.getElementById("chart-ex"),prev=sel.value;
- sel.innerHTML=exs.map(function(e){return '<option>'+esc(e)+'</option>';}).join("");
- if(exs.indexOf(prev)>-1)sel.value=prev;
- renderChart();renderBW();
- var sorted=state.entries.slice().sort(function(a,b){return a.date<b.date?1:-1;});
- document.getElementById("history").innerHTML=sorted.length?sorted.slice(0,30).map(function(e){
-  return '<div class="row"><div class="grow"><div style="font-weight:800">'+esc(e.exercise)+'</div>'
-  +'<div class="meta">'+esc(e.muscle||"")+' · '+fmtDate(e.date)+' · Volumen '+(e.weight*e.reps)+' kg</div></div>'
-  +'<span class="amt">'+e.weight+' kg × '+e.reps+'</span>'
-  +'<button class="small" data-del="'+e.id+'">Borrar</button></div>';}).join("")
-  :'<div class="empty">Sin registros todavía 💪<br>Apunta tu primera serie arriba.</div>';
-}
-function renderChart(){
- var ex=document.getElementById("chart-ex").value;
- var list=state.entries.filter(function(e){return e.exercise===ex;}).sort(function(a,b){return a.date<b.date?-1:1;});
- if(!list.length){document.getElementById("chart").innerHTML='<div class="empty">Elige un ejercicio con registros.</div>';
-  document.getElementById("records").innerHTML="";return;}
- var byDay={};list.forEach(function(e){byDay[e.date]=Math.max(byDay[e.date]||0,e.weight);});
- var dates=Object.keys(byDay).sort(),vals=dates.map(function(d){return byDay[d];});
- document.getElementById("chart").innerHTML=lineChart(dates,vals,"#f97316");
- var best=list.reduce(function(a,e){return e.weight>a.weight?e:a;},list[0]);
- var oneRM=Math.round(best.weight*(1+best.reps/30)*10)/10;
- var diff=Math.round((vals[vals.length-1]-vals[0])*10)/10;
- document.getElementById("records").innerHTML=
-  '<div class="pr">🏆 Récord personal: '+best.weight+' kg × '+best.reps+' reps</div>'
-  +'<div class="row"><div class="grow">1RM estimado</div><span class="amt">'+oneRM+' kg</span></div>'
-  +'<div class="row"><div class="grow">Progreso total</div><span class="amt">'+(diff>=0?"+":"")+diff+' kg</span></div>'
-  +'<div class="row"><div class="grow">Último peso máximo</div><span class="amt">'+vals[vals.length-1]+' kg</span></div>';
-}
-function renderBW(){
- var list=state.bodyweight.slice().sort(function(a,b){return a.date<b.date?-1:1;});
- if(!list.length){document.getElementById("bw-area").innerHTML='<div class="empty">Apunta tu peso y sigue tu evolución corporal.</div>';return;}
- var dates=list.map(function(e){return e.date;}),vals=list.map(function(e){return e.weight;});
- var diff=Math.round((vals[vals.length-1]-vals[0])*10)/10;
- document.getElementById("bw-area").innerHTML=lineChart(dates,vals,"#facc15")
- +'<div class="row"><div class="grow">Peso actual</div><span class="amt">'+vals[vals.length-1]+' kg</span></div>'
- +'<div class="row"><div class="grow">Cambio total</div><span class="amt">'+(diff>=0?"+":"")+diff+' kg</span></div>';
-}
-document.getElementById("date").value=today();document.getElementById("bw-date").value=today();
-document.getElementById("add").onclick=function(){
- var ex=document.getElementById("ex").value.trim();
- var w=parseFloat(document.getElementById("weight").value.replace(",","."));
- var r=parseInt(document.getElementById("reps").value)||0;
- if(!ex||isNaN(w)||w<=0){alert("Escribe el ejercicio y un peso válido.");return;}
- var prevBest=Math.max.apply(null,[0].concat(state.entries.filter(function(e){return e.exercise===ex;}).map(function(e){return e.weight;})));
- state.entries.push({id:Date.now()+Math.random(),exercise:ex,muscle:document.getElementById("muscle").value,
-  weight:Math.round(w*10)/10,reps:r,date:document.getElementById("date").value||today()});
- save();render();document.getElementById("chart-ex").value=ex;renderChart();
- if(w>prevBest&&prevBest>0)alert("🏆 ¡Nuevo récord en "+ex+": "+w+" kg!");};
-document.getElementById("add-bw").onclick=function(){
- var w=parseFloat(document.getElementById("bw").value.replace(",","."));
- if(isNaN(w)||w<=0){alert("Escribe un peso válido.");return;}
- state.bodyweight.push({id:Date.now()+Math.random(),weight:Math.round(w*10)/10,date:document.getElementById("bw-date").value||today()});
- save();render();};
-document.getElementById("chart-ex").onchange=renderChart;
-document.addEventListener("click",function(ev){
- var d=ev.target.closest("[data-del]");
- if(d){var id=+d.getAttribute("data-del");state.entries=state.entries.filter(function(e){return e.id!==id;});save();render();}});
-render();
-</script><script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
-</body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Registro del gym</title>
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="manifest" href="./assets/manifest-Bo2JJhg3.webmanifest" />
+    <link rel="icon" href="./assets/icon-BODMJObu.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-Mg1Nc0EJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BwhPw7he.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+      }
+    </script>
+  </body>
+</html>
