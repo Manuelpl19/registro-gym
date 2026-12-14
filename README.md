@@ -1,5 +1,8 @@
 # Registro del gym
 
+
+> Aplicación personal, simple y eficaz a propósito: sin servidor ni cuentas, los datos se guardan en local en mi móvil y la uso a diario para registrar mi entrenamiento.
+
 Aplicación web para registrar series y ver la evolución **por ejercicio**:
 gráfica de peso máximo por día, récord personal, 1RM estimado, progreso,
 volumen total e historial de series. Incluye seguimiento del peso corporal.
