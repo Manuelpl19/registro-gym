@@ -1,5 +1,6 @@
 # Registro del gym
 
+🔗 **App publicada:** [https://manuelpl19.github.io/registro-gym/](https://manuelpl19.github.io/registro-gym/)
 
 > Aplicación personal, simple y eficaz a propósito: sin servidor ni cuentas, los datos se guardan en local en mi móvil y la uso a diario para registrar mi entrenamiento.
 
